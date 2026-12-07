@@ -54,10 +54,15 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 
 ## APP-003
 
-- Prediction: Pending.
-- Check interpretation: Pending.
-- Browser observation: Pending.
-- Keep decision: Pending.
-- Review: Pending.
-- Help/gaps: Pending.
-- Evidence links / next step: Keep APP-002 before agreeing this lesson.
+- Prediction: Not recorded before implementation. The agreed permission matrix was documented in SPEC.md before building.
+- Design decision: Members can access their dashboard but not admin features. Admins can access both. Permissions must be enforced by the server.
+- Check interpretation: 18 contract tests and 2 Chromium browser tests passed. These checks verified anonymous rejection, member restrictions, admin access, role changes and protection against altered JWT role claims.
+- Browser observation: I logged in as a regular member and tried accessing the admin page. I saw an "Admin access required" message. After changing my account to admin through the terminal, I refreshed the page and successfully accessed the Administration page.
+- Keep decision: Pending learner confirmation.
+- Review: Pending learner review.
+- AI assistance: AI helped implement the admin API, protected admin page and access-denied page. AI also helped troubleshoot browser test failures.
+- Help/gaps: The initial browser tests failed because the admin page headings did not match the expected headings. Updating the page resolved the failures without changing the tests.
+- Evidence: 98 foundation tests, 18 contract tests and 2 Chromium browser tests passed. One dependency deprecation warning remains.
+- Issue: https://github.com/jec87/is373-app-studio/issues/5
+- Pull request: Pending.
+- Next step: Review the documentation, publish the PR, verify CI and merge.
