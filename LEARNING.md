@@ -54,10 +54,13 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 
 ## APP-003
 
-- Prediction: Pending.
-- Check interpretation: Pending.
-- Browser observation: Pending.
-- Keep decision: Pending.
-- Review: Pending.
-- Help/gaps: Pending.
-- Evidence links / next step: Keep APP-002 before agreeing this lesson.
+- Prediction: Before implementation, I expected regular members to receive 403 Forbidden when accessing admin features, while admins would be allowed access. This expectation was documented in SPEC.md.
+- Check interpretation: 98 foundation tests, 18 contract tests and 2 Chromium browser tests passed. These verified authentication, authorization, role changes and rejection of altered admin claims.
+- Browser observation: I logged in as a regular member and was denied access to the admin page. After promoting my account to admin through the terminal, I refreshed the page and successfully accessed Administration.
+- Keep decision: I want to keep the current role system because member and admin access both worked as expected.
+- Review: I reviewed the member and admin experiences and approved keeping the implementation.
+- AI assistance: AI helped implement the admin API, protected admin page and access-denied page, and troubleshoot browser test failures.
+- Help/gaps: Initial browser tests failed because the admin headings did not match the expected headings. Updating them resolved the failures without changing the tests.
+- Evidence: 98 foundation tests, 18 contract tests and 2 Chromium tests passed. One dependency deprecation warning remains.
+- Issue: https://github.com/jec87/is373-app-studio/issues/5
+- Pull request: Pending.

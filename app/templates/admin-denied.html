@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Access denied | DesignSpace{% endblock %}
+
+{% block content %}
+<section class="hero" aria-labelledby="denied-title">
+  <p class="eyebrow">Restricted area</p>
+  <h1 id="denied-title">Admin access required</h1>
+  <p class="lede">
+    Your account does not have administrator permissions.
+    You can still access your personal DesignSpace member area.
+  </p>
+  <a class="button" href="/dashboard">Return to member space</a>
+</section>
+{% endblock %}

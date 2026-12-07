@@ -22,6 +22,7 @@ a simple original SVG mark, coherent copy, navigation and shared style tokens.
 Keep account actions honest about their unfinished state.
 
 | Decision | Agreement |
+| Member accessing admin API | Denied with HTTP 403 |
 |---|---|
 | Visitor and concrete use situation | Pending |
 | Reused IS117 brand, or name / promise / primary archetype | Pending |
@@ -40,6 +41,7 @@ dashboard and logout backed by SQLite. Reuse the prepared password/JWT/CSRF/sess
 helpers; keep data local. New accounts cannot choose their role.
 
 | Decision | Agreement |
+| Member accessing admin API | Denied with HTTP 403 |
 |---|---|
 | Expected public/private behavior and account flow | Pending |
 | Valid and rejected cases to demonstrate | Pending |
@@ -64,8 +66,9 @@ permissions, including for an existing session after a role change.
 | Admin | Allowed | Allowed | Allowed |
 
 | Decision | Agreement |
+| Member accessing admin API | Denied with HTTP 403 |
 |---|---|
-| Intended admin-only result | Pending |
+| Intended admin-only result | A logged-in member receives 403 Forbidden; an admin receives access. |
 | Actual allowed/denied request evidence | Pending |
 | Own issue / branch / PR | Pending |
 
