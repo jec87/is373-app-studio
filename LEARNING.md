@@ -31,13 +31,26 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 
 ## APP-002
 
-- Prediction: Pending.
-- Check interpretation: Pending.
-- Browser observation: Pending.
-- Keep decision: Pending.
-- Review: Pending.
-- Help/gaps: Pending.
-- Evidence links / next step: Keep APP-001 before agreeing this lesson.
+- Prediction: Users who are not logged in should be redirected
+  to the login page, with an option to create an account.
+  Once logged in, they should have access to their personal dashboard.
+- Design decision: Keep the pink and blue DesignSpace theme
+  across signup, login and dashboard pages.
+- Check interpretation: 98 foundation tests, 14 contract tests
+  and 2 Chromium tests passed.
+- Browser observation: I tested the account system and
+  confirmed that it works, including the login redirect.
+- Keep decision: I like the signup and dashboard design and want to keep it.
+- Review: The learner reviewed and approved this reflection.
+- AI assistance: AI helped implement account routes,
+  templates, styling and reuse of prepared security helpers.
+- Help/gaps: The browser test initially failed because the
+  headings did not match the expected text. Updating the
+  headings resolved the failure without changing the tests.
+- Security: Retained the prepared 15-character password
+  requirement, CSRF protection and server-side sessions.
+- Evidence: All 114 tests passed, including actual Chromium.
+- Next step: Review documentation, create PR and verify CI.
 
 ## APP-003
 

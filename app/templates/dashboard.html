@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | DesignSpace{% endblock %}
+{% block content %}
+<section class="account-card dashboard-card">
+  <span class="account-tag">Your creative workspace</span>
+  <h1>Your member space</h1><h2>Welcome, {{ username }}!</h2>
+  <p>This is your private DesignSpace dashboard.</p>
+  <div class="workspace-preview">
+    <h2>Your next big idea</h2>
+    <p>A little inspiration goes a long way. Project organization tools are planned for the future.</p>
+  </div>
+  <form method="post" action="/logout">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <button type="submit">Log out</button>
+  </form>
+</section>
+{% endblock %}
