@@ -51,7 +51,7 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
   requirement, CSRF protection and server-side sessions.
 - Evidence: All 114 tests passed, including actual Chromium.
 - Next step: Review documentation, create PR and verify CI.
-
+  
 ## APP-003
 
 - Prediction: Before implementation, I expected regular members to receive 403 Forbidden when accessing admin features, while admins would be allowed access. This expectation was documented in SPEC.md.
@@ -62,5 +62,13 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 - AI assistance: AI helped implement the admin API, protected admin page and access-denied page, and troubleshoot browser test failures.
 - Help/gaps: Initial browser tests failed because the admin headings did not match the expected headings. Updating them resolved the failures without changing the tests.
 - Evidence: 98 foundation tests, 18 contract tests and 2 Chromium tests passed. One dependency deprecation warning remains.
+- Prediction: Not recorded before implementation. The intended permission matrix was documented in SPEC.md.
+- Check interpretation: 98 foundation tests, 18 contract tests and 2 Chromium browser tests passed. These verified the member/admin permission boundary and role changes.
+- Browser observation: I logged in as a regular member and was denied access to the admin page. After promoting my account through the terminal, I refreshed the page and successfully accessed Administration.
+- Keep decision: I want to keep the current role system because member and admin access both worked as expected.
+- Review: I reviewed the member and admin experiences and approved keeping the implementation.
+- AI assistance: AI helped implement the admin API, protected page and access-denied page, and troubleshoot browser test failures.
+- Help/gaps: The initial browser tests failed because the admin headings did not match the expected headings. Updating them resolved the failures without changing the tests.
+- Evidence: 98 foundation tests, 18 contract tests and 2 Chromium tests passed.
 - Issue: https://github.com/jec87/is373-app-studio/issues/5
 - Pull request: Pending.
