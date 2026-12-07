@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Admin | DesignSpace{% endblock %}
+
+{% block content %}
+<section class="hero" aria-labelledby="admin-title">
+  <p class="eyebrow">DesignSpace Administration</p>
+  <h1 id="admin-title">Welcome, {{ admin.username }}!</h1>
+  <p class="lede">
+    You're in the administrator area. You have permission to access
+    restricted DesignSpace features.
+  </p>
+</section>
+
+<section class="panel">
+  <p class="eyebrow">Account permissions</p>
+  <h2>Administration</h2>
+  <p>Your current role is <strong>{{ admin.role }}</strong>.</p>
+  <a class="text-link" href="/dashboard">Return to member space →</a>
+</section>
+{% endblock %}
