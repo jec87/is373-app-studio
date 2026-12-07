@@ -1,16 +1,20 @@
 {
-  "name": "Your Project",
-  "audience": "Not chosen yet",
-  "archetype": "Not chosen yet",
-  "promise": "Not chosen yet",
-  "headline": "A small idea. A real application.",
-  "summary": "This working page is your starting point. Give it a purpose and a brand, then build accounts and permissions one feature at a time.",
-  "voice": ["Not chosen yet"],
-  "design_direction": "Not chosen yet",
+  "name": "DesignSpace",
+  "audience": "Students and aspiring designers",
+  "archetype": "Creator",
+  "promise": "Organize your ideas and create with confidence.",
+  "headline": "Make space for your creativity.",
+  "summary": "A welcoming workspace for students and aspiring designers to organize ideas and develop creative projects.",
+  "voice": [
+    "Encouraging",
+    "Clear",
+    "Creative"
+  ],
+  "design_direction": "Playful, modern pastel pink and blue with rounded cards",
   "palette": {
-    "ink": "#182C34",
-    "paper": "#F6F5EF",
-    "accent": "#285A50",
+    "ink": "#29243B",
+    "paper": "#FFF7FB",
+    "accent": "#77549A",
     "surface": "#FFFFFF"
   }
 }
